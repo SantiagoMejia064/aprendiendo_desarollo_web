@@ -1,0 +1,188 @@
+body {
+    background-color: #0a0057;
+    overflow-x: hidden;
+    margin: 0;
+}
+
+h1 {
+    font-family: "Roboto";
+    font-size: 60px;
+    font-weight: 800;
+    line-height: 68px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+.custom-h2 {
+    font-family: "Roboto";
+    font-size: 48px;
+    font-weight: 400;
+    font-style: italic;
+    line-height: 56px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.color-text-blue {
+    color: #0a0057;
+}
+
+.color-text-light {
+    color: #ffffff;
+}
+
+p {
+    font-family: "Inter";
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 26px;
+    color: white;
+}
+
+.column-3 {
+    column-count: 3;
+    column-gap: 20px;
+    font-size: 16px;
+    line-height: 1.5;
+    padding: 0px 25px;
+}
+
+.container {
+    max-width: 1140px;
+    width: auto;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.full-width-section-container {
+    width: auto;
+    margin: 0 auto;
+    min-height: 100px;
+}
+
+.section-background-color-light {
+    background-color: aliceblue;
+}
+
+.section-background-color-default {
+    background-color: #0a0057;
+}
+
+.custom-img {
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+}
+
+.gallery-custom-img {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.grid-col-2-equal {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    gap: 50px;
+}
+
+.grid-col-3-equal {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.mx-auto {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.mi-boton-personalizado {
+    background-color: #ffffff;
+    color: #010711;
+    border: none;
+    padding: 20px 240px;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.mi-boton-personalizado-dark {
+    background-color: #010711;
+    color: white;
+    border: none;
+    padding: 20px 40px;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.col {
+    margin: auto;
+}
+
+/*  ESTILOS PARA MOBILE */
+
+.show-on-mobile {
+    display: none;
+}
+
+.show-on-desktop {
+    display: block;
+}
+
+@media (max-width: 767px) {
+
+    h1 {
+        font-size: 28px;
+        font-weight: 600;
+        line-height: 50px;
+    }
+
+    .column-3 {
+        column-count: 1;
+        column-gap: 20px;
+        padding: 0px 25px;
+    }
+
+    .mi-boton-personalizado {
+        background-color: #ffffff;
+        color: #010711;
+        border: none;
+        padding: 20px 60px;
+        font-size: 16px;
+        font-weight: 500;
+        text-align: center;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+    .grid-col-2-equal {
+        grid-template-columns: 100%;
+        gap: 50px;
+    }
+
+    .section-background-color-default {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+
+    .show-on-mobile {
+        display: block;
+    }
+
+    .show-on-desktop {
+        display: none;
+    }
+}

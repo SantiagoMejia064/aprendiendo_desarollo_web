@@ -4,6 +4,12 @@ body {
     margin: 0;
 }
 
+div.col>img.gallery-custom-img {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
 h1 {
     font-family: "Roboto";
     font-size: 60px;
@@ -57,7 +63,6 @@ p {
     max-width: 1140px;
     width: auto;
     margin: auto;
-    padding: 30px 20px;
 }
 
 .full-width-section-container {
@@ -81,7 +86,7 @@ p {
 }
 
 .gallery-custom-img {
-    max-width: 400px;
+    max-width: 500px;
     width: 100%;
     height: auto;
     display: block;
@@ -97,6 +102,7 @@ p {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 30px;
+    justify-content: center;
 }
 
 .mx-auto {
@@ -130,6 +136,7 @@ p {
 
 .col {
     margin: auto;
+    width: 100%;
 }
 
 /*  ESTILOS PARA MOBILE */
@@ -142,10 +149,19 @@ p {
     display: block;
 }
 
+@media (max-width: 1200px) {
+    div.container {
+        padding: 0px 30px;
+    }
+}
+
 @media (max-width: 767px) {
+    div.container {
+        padding: 0px 20px;
+    }
 
     h1 {
-        font-size: 28px;
+        font-size: 48px;
         font-weight: 600;
         line-height: 50px;
     }
@@ -184,5 +200,46 @@ p {
 
     .show-on-desktop {
         display: none;
+    }
+
+    .text-aling-center-mobile {
+        text-align: center;
+    }
+
+    .mx-auto-mobile {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .custom-h2 {
+        font-size: 40px;
+        line-height: 38px;
+    }
+
+    .grid-col-3-equal {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+}
+
+
+@media (max-width: 530px) {
+    div.container {
+        padding: 0px 10px;
+    }
+
+    .h1 {
+        font-size: 40px;
+        line-height: 36px;
+    }
+
+    .custom-h2 {
+        font-size: 32px;
+        line-height: 30px;
+    }
+
+    .grid-col-3-equal {
+        grid-template-columns: 100%;
+        gap: 30px;
     }
 }
